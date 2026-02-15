@@ -1,8 +1,8 @@
-# 🏠 AI-Based Smart Home Monitoring and Predictive Safety System
+#  AI-Based Smart Home Monitoring and Predictive Safety System
 
 ---
 
-## 📌 1. Project Overview
+##  1. Project Overview
 
 This project proposes an AI-powered Smart Home Monitoring and Predictive Safety System that integrates IoT sensors, embedded systems, and machine learning algorithms to detect abnormal household conditions.
 
@@ -10,7 +10,7 @@ The system monitors water pressure, gas leakage, electrical usage, appliance act
 
 ---
 
-## 🎯 2. Objectives
+## 2. Objectives
 
 - Monitor water pressure at multiple pipeline points
 - Detect pipe damage using pressure variation
@@ -194,7 +194,7 @@ Table: sensor_data
 
 ---
 
-## 🔐 6. Non-Functional Requirements
+## 6. Non-Functional Requirements
 
 - Real-time processing capability
 - Secure communication between devices
@@ -205,7 +205,7 @@ Table: sensor_data
 
 ---
 
-## 🧰 7. Hardware Requirements
+## 7. Hardware Requirements
 
 - Arduino Uno
 - Raspberry Pi 4
@@ -220,7 +220,7 @@ Table: sensor_data
 
 ---
 
-## 💻 8. Software Requirements
+## 8. Software Requirements
 
 - Python 3
 - Flask (Web Framework)
@@ -231,7 +231,7 @@ Table: sensor_data
 
 ---
 
-## 🚀 9. Expected Outcomes
+## 9. Expected Outcomes
 
 - Early detection of pipe leakage
 - Reduced energy wastage
